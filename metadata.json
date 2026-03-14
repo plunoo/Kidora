@@ -1,0 +1,7 @@
+{
+  "name": "Kidora Phones & Accessories",
+  "description": "Modern e-commerce platform for Kidora Phones & Accessories, offering 100% original iPhones with flexible installment plans in Ghana.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
